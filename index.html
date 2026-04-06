@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Good Pizza Deal</title>
+	<link rel="stylesheet" href="styles.css">
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Playwrite+IE:wght@100..400&display=swap" rel="stylesheet">
+</head>
+<body class="bg-blue-500 text-neutral-50">
+	<nav class="bg-blue-950">
+		<h1 class="p-5 font-['Playwrite_IE'] drop-shadow-md">Good Pizza Deal</h1>
+	</nav>
+	<main class="p-10">
+		<div class="mb-5 p-5 bg-sky-500 border border-neutral-50">
+			<form class="flex flex-col sm:flex-row justify-center sm:gap-2">
+				<div class="p-1">
+				<label>Big Pizza Diameter:</label>
+				<input type="number" min="0" name="bigPizza" id="input1" class="bg-neutral-50 text-neutral-950 rounded-full px-2" onchange="changeArea1()">
+				</div>
+				<div class="p-1">
+				<label>Small Pizza Diameter:</label>
+				<input type="number" min="0" name="smallPizzas" id="input2" class="bg-neutral-50 text-neutral-950 rounded-full px-2" onchange="changeArea2()">
+				</div>
+			</form>
+		</div>
+
+		<div class="grid grid-rows-[1fr_3px_1fr] sm:grid-rows-1 grid-cols-1 sm:grid-cols-[1fr_3px_1fr] justify-center content-stretch items-stretch border border-neutral-50 bg-sky-500 h-1/2">
+			<div class="min-h-10 grow p-5 overflow-hidden flex justify-center items-center">
+				<div class="min-w-80 max-w-80 min-h-80 max-h-80 border border-dashed border-neutral-50 rounded-full flex justify-center items-center">
+					<div class="m-auto h-full">
+					<h1 class="font-['Playwrite_IE']">Total Area:</h1>
+					<p id="area1" class="text-center flipX">0"&#178;</p>
+					</div>
+				</div>
+			</div>
+
+			<div class="w-auto sm:w-1 h-1 sm:h-auto border border-dashed border-neutral-50"></div>
+
+			<div class="min-h-10 grow p-5 overflow-hidden flex justify-center items-center">
+				<div class="flex flex-row sm:flex-col justify-center items-center">
+					<div class="inline-block w-50 h-50 border border-dashed border-neutral-50 rounded-full">
+						<div class="h-full flex justify-center items-center">
+						<h1 class="font-['Playwrite_IE']">Total Area:</h1>
+						</div>
+					</div>
+					<div class="inline-block w-50 h-50 border border-dashed border-neutral-50 rounded-full flex justify-center items-center">
+						<div class="h-full flex justify-center items-center">
+						<p id="area2" class="text-center flipX">0"&#178;</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</main>
+	<footer></footer>
+
+	<script src="index.js"></script>
+</body>
+</html>

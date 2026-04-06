@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+body {
+	background-size: 20px 20px;
+ 	background-image:
+    	linear-gradient(to right, var(--color-sky-200) 1px, transparent 1px),
+    	linear-gradient(to bottom, var(--color-sky-200) 1px, transparent 1px);
+ 	background-attachment: fixed;
+}
+
+.flipX {
+  animation: 0.2s anim-flipX ease;
+}
+@keyframes anim-flipX {
+  0% {
+    opacity: 0;
+    transform: rotateX(90def);
+  }
+  50% {
+    opacity: 1;
+    transform: rotateX(720deg);
+  }
+  100% {
+    /* animate nothing to pause animation at the end */
+    opacity: 1;
+    transform: rotateX(720deg);
+  }
+}
